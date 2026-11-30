@@ -6,7 +6,7 @@ public:
         if (dp[i] == -1) {
             int a = nums[i] + helper(nums, i - 2, dp, n);
             int b = helper(nums, i - 1, dp, n);
-            dp[i] = max(nums[i] + helper(nums, i - 2, dp, n), helper(nums, i - 1, dp, n));
+            dp[i] = max(a, b);
         }
         return dp[i];
     }
