@@ -667,6 +667,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/lakshyasingh-1/leetcode-solutions/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/lakshyasingh-1/leetcode-solutions/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/lakshyasingh-1/leetcode-solutions/tree/master/0051-n-queens) |
+| [0052-n-queens-ii](https://github.com/lakshyasingh-1/leetcode-solutions/tree/master/0052-n-queens-ii) |
 | [0078-subsets](https://github.com/lakshyasingh-1/leetcode-solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/lakshyasingh-1/leetcode-solutions/tree/master/0090-subsets-ii) |
 | [0257-binary-tree-paths](https://github.com/lakshyasingh-1/leetcode-solutions/tree/master/0257-binary-tree-paths) |
@@ -713,6 +714,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/lakshyasingh-1/leetcode-solutions/tree/master/0051-n-queens) |
+| [0052-n-queens-ii](https://github.com/lakshyasingh-1/leetcode-solutions/tree/master/0052-n-queens-ii) |
 ## Number Theory
 |  |
 | ------- |
