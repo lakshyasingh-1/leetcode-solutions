@@ -1,7 +1,7 @@
 class Solution {
 public:
     bool valid(vector<string>& mat, int n, int r, int c) {
-        for (int i = 0; i < r; i++) { 
+        for (int i = r; i >= 0; i--) { 
             if (mat[i][c] == 'Q')
                 return false;
         }
