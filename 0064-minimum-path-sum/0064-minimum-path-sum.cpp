@@ -1,7 +1,7 @@
 class Solution {
 public:
     int helper(int i, int j, vector<vector<int>>& grid, vector<vector<int>>& dp){
-        if(i<0 or j<0) return 1e9;
+        if(i<0 or j<0) return INT_MAX;
         if(i==0 and j==0) return grid[0][0];
         if(dp[i][j]==-1){
             int a = helper(i-1, j, grid, dp);
