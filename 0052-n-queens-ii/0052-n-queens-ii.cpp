@@ -2,21 +2,19 @@ class Solution {
 public:
     int count = 0;
     bool valid(vector<string>& mat, int n, int r, int c) {
-        for (int i = 0; i < r; i++) { 
+        for (int i = r; i >= 0; i--) {
             if (mat[i][c] == 'Q')
                 return false;
         }
-        int i = r - 1; 
-        int j = c - 1;
-        while (i >= 0 && j >= 0) {
+        int i = r - 1, j = c - 1;
+        while (i >= 0 and j >= 0) {
             if (mat[i][j] == 'Q')
                 return false;
             i--;
             j--;
         }
-        i = r - 1; 
-        j = c + 1;
-        while (i >= 0 && j < n) {
+        i = r - 1, j = c + 1;
+        while (i >= 0 and j < n) {
             if (mat[i][j] == 'Q')
                 return false;
             i--;
@@ -24,7 +22,6 @@ public:
         }
         return true;
     }
-
     void allNQueens(int r, vector<string>& mat, int n) {
         if (r == n) {
             count++;
